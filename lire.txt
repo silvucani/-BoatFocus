@@ -1,0 +1,1 @@
+Le vrai repo github est en privé ( vue que c'est une application IOS qui sortira, je ne veux pas que les gens voient le source code.) je posterai le problème de maritime ici.
